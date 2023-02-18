@@ -87,3 +87,41 @@ Blog search page
 
 ![26](https://user-images.githubusercontent.com/73490336/219879200-5a42e8bc-1e47-48c4-b265-04ff48151a8e.PNG)
 
+Blog detail page
+
+![27](https://user-images.githubusercontent.com/73490336/219879231-1457b803-de6c-4159-ac09-791dfaaa8204.PNG)
+
+Contact page
+
+![28](https://user-images.githubusercontent.com/73490336/219879237-4757cecd-24ea-4e86-92f1-2f82843df60b.PNG)
+
+About pages and other info pages
+
+![29](https://user-images.githubusercontent.com/73490336/219879245-bb7fdb19-6bf2-4e32-985f-d343f7878ca8.PNG)
+
+![30](https://user-images.githubusercontent.com/73490336/219879260-2d480967-3690-479e-ae4b-f36747ef9faf.PNG)
+
+![31](https://user-images.githubusercontent.com/73490336/219879264-f3e791b9-a3ff-43ed-ae0e-5ed6e92ba4bb.PNG)
+
+
+## Admin pages
+
+Login page (users from outside can’t reach this pages, they only see the missing error page because of ip restriction. İt can set through site settings.)
+
+![32](https://user-images.githubusercontent.com/73490336/219879282-5ea59fa8-0709-4960-9325-f42aed4e98dd.png)
+
+Welcome and statistics page (there are lots of information about website like traffic, number of gifts, number of messages, waiting requests etc.)
+
+![33](https://user-images.githubusercontent.com/73490336/219879289-525562a9-7bd3-4d38-b02a-d1d30777f934.png)
+
+All of website content can configure with this panel. These are blogs, banners, gifts/products (a huge number of products are gotten by robot program which checks producs from websites automaticly), categories and brands (also these are gotten by robot program), user management, sale processes, create notifications, send bulk mails pages.
+
+![34](https://user-images.githubusercontent.com/73490336/219879303-39ea4ac3-1656-47a3-9a86-53c1d615b78e.png)
+
+Specific reports and statistics pages
+
+![35](https://user-images.githubusercontent.com/73490336/219879310-aca06302-29c1-4c60-8b87-d196e7fac733.png)
+
+Settings pages (you can manage redis cache, see logs or update programs some features)
+
+![36](https://user-images.githubusercontent.com/73490336/219879325-49e43033-4e3f-4293-90ed-91596c4ba040.png)
